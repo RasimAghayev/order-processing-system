@@ -1,0 +1,114 @@
+# Dependabot Configuration
+
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "UTC"
+    target-branch: "preview"
+    open-pull-requests-limit: 10
+    labels: ["dependencies", "github-actions", "security"]
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    reviewers: ["RasimAghayev"]
+    assignees: ["RasimAghayev"]
+
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "UTC"
+    target-branch: "preview"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "docker", "security"]
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    reviewers: ["RasimAghayev"]
+
+  - package-ecosystem: "gomod"
+    directory: "/templates/go-orders"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "UTC"
+    target-branch: "preview"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "go", "security"]
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    reviewers: ["RasimAghayev"]
+
+  - package-ecosystem: "maven"
+    directory: "/templates/java-orders"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "UTC"
+    target-branch: "preview"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "java", "maven", "security"]
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    reviewers: ["RasimAghayev"]
+    ignore:
+      - dependency-name: "org.springframework.boot:*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "org.axonframework:*"
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: "pip"
+    directory: "/templates/python-orders"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "UTC"
+    target-branch: "preview"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "python", "security"]
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    reviewers: ["RasimAghayev"]
+
+  - package-ecosystem: "npm"
+    directory: "/templates/node-orders"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "UTC"
+    target-branch: "preview"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "nodejs", "npm", "security"]
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    reviewers: ["RasimAghayev"]
+
+  - package-ecosystem: "cargo"
+    directory: "/templates/rust-orders"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "UTC"
+    target-branch: "preview"
+    open-pull-requests-limit: 5
+    labels: ["dependencies", "rust", "cargo", "security"]
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    reviewers: ["RasimAghayev"]
