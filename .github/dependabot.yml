@@ -9,6 +9,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 10
     labels: ["dependencies", "github-actions", "security"]
     commit-message:
@@ -24,6 +25,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "docker", "security"]
     commit-message:
@@ -38,6 +40,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "go", "security"]
     commit-message:
@@ -52,6 +55,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "java", "maven", "security"]
     commit-message:
@@ -60,9 +64,9 @@ updates:
     reviewers: ["RasimAghayev"]
     ignore:
       - dependency-name: "org.springframework.boot:*"
-        update-type: "version-update:semver-major"
+        update-types: ["version-update:semver-major"]
       - dependency-name: "org.axonframework:*"
-        update-type: "version-update:semver-major"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "pip"
     directory: "/templates/python-orders"
@@ -71,6 +75,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "python", "security"]
     commit-message:
@@ -85,6 +90,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "nodejs", "npm", "security"]
     commit-message:
@@ -99,6 +105,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "rust", "cargo", "security"]
     commit-message:
