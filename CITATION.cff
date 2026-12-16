@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "order-processing-system"
+abstract: "Production-ready multi-stack order processing system template. Supports Go, Java, Python, Node.js, and Rust with order lifecycle, inventory management, saga/CQRS/event sourcing patterns, payment integration, event-driven architecture (Kafka/RabbitMQ/NATS), Docker, Kubernetes, Helm, and CI/CD built-in."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/order-processing-system"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
