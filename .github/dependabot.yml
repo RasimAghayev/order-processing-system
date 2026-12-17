@@ -9,6 +9,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    cooldown: { default-days: 7 }   # supply-chain: skip versions younger than 7 days (security updates bypass it)
     target-branch: "preview"
     open-pull-requests-limit: 10
     labels: ["dependencies", "github-actions", "security"]
@@ -25,6 +26,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    cooldown: { default-days: 7 }   # supply-chain: skip versions younger than 7 days (security updates bypass it)
     target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "docker", "security"]
@@ -40,6 +42,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    cooldown: { default-days: 7 }   # supply-chain: skip versions younger than 7 days (security updates bypass it)
     target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "go", "security"]
@@ -55,6 +58,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    cooldown: { default-days: 7 }   # supply-chain: skip versions younger than 7 days (security updates bypass it)
     target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "java", "maven", "security"]
@@ -75,6 +79,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    cooldown: { default-days: 7 }   # supply-chain: skip versions younger than 7 days (security updates bypass it)
     target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "python", "security"]
@@ -90,6 +95,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    cooldown: { default-days: 7 }   # supply-chain: skip versions younger than 7 days (security updates bypass it)
     target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "nodejs", "npm", "security"]
@@ -105,6 +111,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    cooldown: { default-days: 7 }   # supply-chain: skip versions younger than 7 days (security updates bypass it)
     target-branch: "preview"
     open-pull-requests-limit: 5
     labels: ["dependencies", "rust", "cargo", "security"]
